@@ -1,0 +1,53 @@
+# dependencies
+node_modules/
+
+# turbo
+.turbo/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Generated native folders (Expo Continuous Native Generation)
+apps/*/android/
+apps/*/ios/
+# Native (Kotlin/Gradle) apps opt back in with their own .gitignore — see CLAUDE.md
+.kotlin/
+.gradle/
+local.properties
+build/
+
+# Signing material — NEVER commit
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+google-services.json
+service-account*.json
+
+# Metro
+.metro-health-check*
+
+# logs
+npm-debug.*
+pnpm-debug.*
+
+# OS / editors
+.DS_Store
+.idea/
+*.orig.*
+
+# env
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# Claude local settings
+.claude/settings.local.json

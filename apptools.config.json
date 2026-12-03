@@ -1,0 +1,4 @@
+{
+  "androidPackagePrefix": "com.apptools",
+  "template": "expo-app"
+}
